@@ -1,14 +1,13 @@
-# Navigation
+<details>
+  <summary>Fundament gießen</summary>
 
-- [Home](Home)
-- [Projektübersicht](Projektübersicht)
+  - [Vorbereitung](Vorbereitung)
+  - [Schalung und Bewehrung](Schalung-und-Bewehrung)
+  - [Betonieren](Betonieren)
+  - [Nachbehandlung](Nachbehandlung)
+
+</details>
+
 - [Baugrund](Baugrund)
-- [Fundament gießen](Fundament-gießen)
-- [Vorbereitung](Vorbereitung)
-- [Schalung und Bewehrung](Schalung-und-Bewehrung)
-- [Betonieren](Betonieren)
-- [Nachbehandlung](Nachbehandlung)
-- [Bewehrungsarten](Bewehrungsarten)
-- [Betonmischung](Betonmischung)
-- [Werkzeuge und Materialien](Werkzeuge-und-Materialien)
+- [Projektübersicht](Projektübersicht)
 - [FAQ](FAQ)
